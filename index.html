@@ -785,7 +785,7 @@ body {
           <div class="cc-meta">
             <div class="cc-name">默沉悦（第一设定）</div>
             <div class="cc-desc">小熊猫，目前不太常出场，前后变化有一点大。</div>
-            <a class="cc-link" href="./mochenyue-setting.docx" download="默沉悦设定.docx">设定文档 ↓</a>
+            <a class="cc-link doc-download" href="./mochenyue-setting.docx" download="默沉悦设定.docx">设定文档 ↓</a>
           </div>
         </div>
         <div class="char-card">
@@ -793,7 +793,7 @@ body {
           <div class="cc-meta">
             <div class="cc-name">西瑞（第二设定）</div>
             <div class="cc-desc">东亚灰狼，目前正在常使用的设定。</div>
-            <a class="cc-link" href="./xirui-setting-v8.6.5.docx" download="西瑞-v8.6.5.docx">设定文档 ↓</a>
+            <a class="cc-link doc-download" href="./xirui-setting-v8.6.5.docx" download="西瑞-v8.6.5.docx">设定文档 ↓</a>
           </div>
         </div>
       </div>
@@ -1387,6 +1387,28 @@ body {
   document.querySelector('[data-open-qqgroup]').addEventListener('click', openQQGroup);
 
 })();
+
+/* ===================== 设定文档：点击直接下载（不跳转预览） ===================== */
+document.querySelectorAll('a.doc-download').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var url = a.getAttribute('href');
+    var name = a.getAttribute('download') || url.split('/').pop();
+    fetch(url, { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.blob(); })
+      .then(function (blob) {
+        var obj = URL.createObjectURL(blob);
+        var t = document.createElement('a');
+        t.href = obj;
+        t.download = name;
+        document.body.appendChild(t);
+        t.click();
+        t.remove();
+        setTimeout(function () { URL.revokeObjectURL(obj); }, 5000);
+      })
+      .catch(function () { window.open(url, '_blank'); });
+  });
+});
 </script>
 </body>
 </html>
