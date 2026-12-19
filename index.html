@@ -638,6 +638,22 @@ body {
   transition: background .16s;
 }
 .link-btn:hover { background: rgba(0,120,212,0.14); }
+.char-card .cc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(0,120,212,0.08);
+  border: 1px solid rgba(0,120,212,0.2);
+  color: var(--accent);
+  font-size: 12px;
+  text-decoration: none;
+  transition: background .16s;
+}
+.char-card .cc-link:hover { background: rgba(0,120,212,0.16); }
+
 
 .banner-img {
   width: 100%;
@@ -669,15 +685,15 @@ body {
 
 <!-- ===================== 开屏加载 ===================== -->
 <div class="splash" id="splash">
-  <img class="splash-avatar" src="./Profile.jpg" alt="西瑞">
+  <img class="splash-avatar" src="./Profile-1.jpg" alt="西瑞">
   <div class="ring-loader"></div>
   <div class="splash-tip">正在加载网页</div>
 </div>
 
 <!-- ===================== Win11 登录界面 ===================== -->
 <div class="login-screen" id="loginScreen">
-  <img class="login-avatar" src="./Profile.jpg" alt="西瑞">
-  <div class="login-name">瑞Auspiciousの个人网页</div>
+  <img class="login-avatar" src="./Profile-1.jpg" alt="西瑞">
+  <div class="login-name">西瑞の个人网页</div>
   <div class="login-dots"><i></i><i></i><i></i></div>
   <div class="login-wait">请稍等...</div>
 </div>
@@ -769,13 +785,15 @@ body {
           <div class="cc-meta">
             <div class="cc-name">默沉悦（第一设定）</div>
             <div class="cc-desc">小熊猫，目前不太常出场，前后变化有一点大。</div>
+            <a class="cc-link" href="./files/mochenyue-setting.docx" download="默沉悦设定.docx">设定文档 ↓</a>
           </div>
         </div>
         <div class="char-card">
-          <img src="./rui.jpg" alt="西瑞设定图">
+          <img src="./rui-1.png" alt="西瑞设定图">
           <div class="cc-meta">
             <div class="cc-name">西瑞（第二设定）</div>
             <div class="cc-desc">东亚灰狼，目前正在常使用的设定。</div>
+            <a class="cc-link" href="./files/xirui-setting-v8.6.5.docx" download="西瑞-v8.6.5.docx">设定文档 ↓</a>
           </div>
         </div>
       </div>
@@ -860,7 +878,7 @@ body {
 
             <!-- 林世界统计卡片（与瀚星海统一风格） -->
             <div class="world-stats">
-              <div class="ws-item"><div class="ws-label">大陆名称</div><div class="ws-value">乌兹替洼大陆</div></div>
+              <div class="ws-item"><div class="ws-label">大陆名称</div><div class="ws-value">乌突替洼大陆</div></div>
               <div class="ws-item"><div class="ws-label">主要文明区</div><div class="ws-value">4 个</div></div>
               <div class="ws-item"><div class="ws-label">原始区</div><div class="ws-value">5 个</div></div>
               <div class="ws-item"><div class="ws-label">核心城市</div><div class="ws-value">阿纳斯</div></div>
@@ -869,13 +887,13 @@ body {
               <div class="ws-item"><div class="ws-label">里尔草原占比</div><div class="ws-value">44%</div></div>
               <div class="ws-item"><div class="ws-label">相邻海域</div><div class="ws-value">乌兹海 / 提顿洋 / 杜尔洋</div></div>
               <div class="ws-item"><div class="ws-label">主要种族</div><div class="ws-value">狼 / 狐 / 小熊猫 / 猫 / 熊</div></div>
-              <div class="ws-item"><div class="ws-label">通行语言</div><div class="ws-value">乌兹替洼通行语</div></div>
+              <div class="ws-item"><div class="ws-label">通行语言</div><div class="ws-value">乌突替洼通行语</div></div>
             </div>
 
-            <div class="sub-title">一，乌兹替洼大陆</div>
+            <div class="sub-title">一，乌突替洼大陆</div>
             <div class="content-block">
               <p><strong>1-简述：</strong></p>
-              <p>乌兹替洼大陆被乌兹海，提顿洋，杜尔洋包围。大陆的边缘是现代文明的栖息之地，巨大的森林，峡湾，平原创造了大陆上最丰饶的世界。</p>
+              <p>乌突替洼大陆被乌兹海，提顿洋，杜尔洋包围。大陆的边缘是现代文明的栖息之地，巨大的森林，峡湾，平原创造了大陆上最丰饶的世界。</p>
               <p>狼族，狐族，小熊猫组共生在由森林和草原组成的里尔地区，这里连接着大陆的最深处。</p>
               <p>猫族占据了充斥着峡湾的特瑞斯地区，娇小体型让他们与这里格格不入却阻挡不了猫族的脚步。</p>
               <p>熊族生存在匹欧利平原，熊族筑起的灯塔照亮了黑夜。为旅者指明了何去何从。</p>
@@ -889,7 +907,7 @@ body {
             <div class="sub-title">2. 里尔地区</div>
             <div class="content-block">
               <p><strong>1-简述</strong></p>
-              <p>里尔地区是位于乌兹替洼大陆中低纬度的混合生态区，主要由森林和草原组成，临近杜尔洋。森林覆盖了里尔地区55%的陆地，另外44%是巨大的草原，其他的峡谷，平原，丘陵，山脉统治了剩下的1%。</p>
+              <p>里尔地区是位于乌突替洼大陆中低纬度的混合生态区，主要由森林和草原组成，临近杜尔洋。森林覆盖了里尔地区55%的陆地，另外44%是巨大的草原，其他的峡谷，平原，丘陵，山脉统治了剩下的1%。</p>
               <p><strong>2-种族分布</strong></p>
               <p>狼族主要位于里尔地区的北部，阿斯森林和星空草原组成了这里的地面。狼族建立了大大小小的城市圈分布在阿斯森林中，其中的阿纳斯是绝对的核心。</p>
               <p>狐族喜欢生活在里尔地区的南部，狐族组建的联盟成为了森林里不可忽视的共同体。当然也有狐族选择定居在了北部，他们建立的民京斯大区紧邻阿纳斯。</p>
@@ -902,7 +920,7 @@ body {
               <p><strong>2. 种族：</strong>森林狼</p>
               <p><strong>3. 人口：</strong>3.8亿</p>
               <p><strong>4. 行政区划：</strong>阿纳斯城，甲卫一城，甲卫二城，乙卫一城，乙卫二城</p>
-              <p><strong>5. 语言：</strong>狼族语 / 乌兹替洼通行语言</p>
+              <p><strong>5. 语言：</strong>狼族语 / 乌突替洼通行语言</p>
               <p><strong>6. 特殊：</strong>勘探者始发地之一</p>
             </div>
 
@@ -963,7 +981,7 @@ body {
             <span class="cf-label">QQ号</span>
             <span class="cf-value" id="qq-value">189773824</span>
           </div>
-          <img class="qr-image" src="./QQ.jpg" alt="QQ二维码">
+          <img class="qr-image" src="./QQ-1.png" alt="QQ二维码">
           <div class="btn-row">
             <button class="win-btn primary" data-open-qq>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
@@ -988,7 +1006,7 @@ body {
             <span class="cf-label">微信号</span>
             <span class="cf-value" id="wx-value">xirui-SeeRain</span>
           </div>
-          <img class="qr-image" src="./wechat.jpg" alt="微信二维码">
+          <img class="qr-image" src="./wechat-1.png" alt="微信二维码">
           <div class="btn-row">
             <button class="win-btn primary" data-open-wx>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
